@@ -1,0 +1,18 @@
+[project]
+name = "face-dataset-tools"
+version = "0.1.0"
+description = 'Build consent manifests and leakage-free subject splits for face datasets you own.'
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = ['numpy>=1.26']
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["face_dataset_tools*"]
